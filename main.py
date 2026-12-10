@@ -8,7 +8,7 @@ import os
 import sys
 
 
-SETUP = "Save your name, boss, and one job in DAY1.md on day one \u2014 "
+SETUP = "Save your name, your boss, and one job in DAY1.md \u2014 "
 PUNCH = "your context window eats it by lunch, and Dave redoes your morning."
 
 ADVICE = SETUP + PUNCH
