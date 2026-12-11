@@ -9,18 +9,18 @@ entered in the [make.fun competition](https://make.fun/c/u-jefflie-first-day-adv
 
 ## The line
 
-> Save your name, boss, and one job in DAY1.md on day one — your context window eats it by lunch, and Dave redoes your morning.
+> Get your token budget in writing on day one: by 2:17 p.m. you'll burn Dave's $400 proving one button was decorative.
 
-125 characters (127 bytes), inside the 140-character gate. The advice is
-something the agent can actually do on day one — write three facts into a
-named file before its first task — because its own defect, the context
-window, will eat the rest by lunch, and the cost lands on a named person:
-Dave spends his morning redoing the work.
+116 characters (83% of the 140-character gate), 21 words, one sentence. The advice is something
+the agent can actually do on day one — get its token budget in writing
+— because its own defect, runaway over-verification, will otherwise
+burn a named person's money by mid-afternoon proving a decorative
+button was decorative.
 
 ## Run
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 Writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
